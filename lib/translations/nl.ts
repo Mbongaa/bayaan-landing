@@ -199,21 +199,21 @@ export const nl: TranslationStructure = {
     testimonial1: {
       name: 'Sheikh Ahmad Hassan', // Keep name as is
       role: 'Imam, Masjid Al-Noor', // 'Imam, Masjid Al-Noor'
-      location: 'Amsterdam, Nederland', // 'Amsterdam, Netherlands'
+      location: 'Roermond, Nederland', // 'Roermond, Netherlands'
       content: 'Bayaan heeft onze vrijdaggebeden getransformeerd. Onze niet-arabisch sprekende jongeren zijn eindelijk betrokken en begrijpen de khutbah. Dit is echte dawah in actie.', // 'Bayaan has transformed our Friday prayers. Our non-Arabic speaking youth are finally engaged and understanding the khutbah. This is true Dawah in action.'
       highlight: 'jongerenbetrokkenheid met 300% toegenomen', // 'Youth engagement increased by 300%'
     },
     testimonial2: {
-      name: 'Sister Fatima Al-Rashid', // Keep name as is
+      name: 'Sheikh Mamdouh', // Keep name as is
       role: 'gemeenschapsdirecteur', // 'Community Director'
-      location: 'Londen, VK', // 'London, UK'
+      location: 'Eindhoven, Nederland', // 'Eindhoven, Netherlands'
       content: 'als een diverse gemeenschap met meer dan 15 nationaliteiten, overbrugt bayaan onze taalkloven prachtig. het heeft onze banden versterkt en ons dawah-bereik aanzienlijk vergroot.', // 'As a diverse community with over 15 nationalities, Bayaan bridges our language gaps beautifully. It\'s strengthened our bonds and expanded our Dawah reach significantly.'
       highlight: '15+ nationaliteiten verenigd', // '15+ nationalities united'
     },
     testimonial3: {
       name: 'Brother Yusuf Ibrahim', // Keep name as is
       role: 'moskeebestuurder', // 'Mosque Administrator'
-      location: 'Brussel, België', // 'Brussels, Belgium'
+      location: 'Maaseik, België', // 'Maaseik, Belgium'
       content: 'de eenvoud van de installatie verbaasde ons. binnen enkele minuten hadden onze oudere gemeenteleden toegang tot vertalingen op hun telefoons. technologie die het geloof perfect dient.', // 'The simplicity of setup amazed us. Within minutes, our elderly congregation members were accessing translations on their phones. Technology serving faith perfectly.'
       highlight: 'installatie in minder dan 10 minuten', // 'Setup in under 10 minutes'
     },
@@ -251,7 +251,7 @@ export const nl: TranslationStructure = {
         name: 'starter', // 'starter'
         description: 'perfect voor kleine moskeeën met vrijdagpreken en incidentele aankondigingen', // 'perfect for small mosques with friday sermons and occasional announcements'
         price: {
-          monthly: '€49', // Keep price as is
+          monthly: '€99', // Keep price as is
           yearly: '€470', // Keep price as is
         },
         features: [
@@ -270,7 +270,7 @@ export const nl: TranslationStructure = {
         description: 'ideaal voor actieve moskeeën met regelmatige programma\'s en lessen', // 'ideal for active mosques with regular programs and classes'
         popularBadge: 'meest populair', // 'most popular'
         price: {
-          monthly: '€99', // Keep price as is
+          monthly: '€199', // Keep price as is
           yearly: '€950', // Keep price as is
         },
         features: [

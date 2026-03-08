@@ -199,21 +199,21 @@ export const ar: TranslationStructure = {
     testimonial1: {
       name: 'الشيخ أحمد حسن', // Arabic version of 'Sheikh Ahmad Hassan'
       role: 'إمام، مسجد النور', // 'Imam, Masjid Al-Noor'
-      location: 'أمستردام، هولندا', // 'Amsterdam, Netherlands'
+      location: 'رورموند، هولندا', // 'Roermond, Netherlands'
       content: 'لقد غير بيان صلاة الجمعة لدينا. شبابنا غير الناطقين بالعربية يشاركون أخيرًا ويفهمون الخطبة. هذه هي الدعوة الحقيقية في العمل.', // 'Bayaan has transformed our Friday prayers. Our non-Arabic speaking youth are finally engaged and understanding the khutbah. This is true Dawah in action.'
       highlight: 'زيادة مشاركة الشباب بنسبة ٣٠٠٪', // 'Youth engagement increased by 300%'
     },
     testimonial2: {
-      name: 'الأخت فاطمة الراشد', // Arabic version of 'Sister Fatima Al-Rashid'
+      name: 'الشيخ ممدوح', // Arabic version of 'Sheikh Mamdouh'
       role: 'مديرة المجتمع', // 'Community Director'
-      location: 'لندن، المملكة المتحدة', // 'London, UK'
+      location: 'آيندهوفن، هولندا', // 'Eindhoven, Netherlands'
       content: 'كمجتمع متنوع يضم أكثر من ١٥ جنسية، يسد بيان فجواتنا اللغوية بشكل جميل. لقد عزز روابطنا ووسع نطاق دعوتنا بشكل كبير.', // 'As a diverse community with over 15 nationalities, Bayaan bridges our language gaps beautifully. It\'s strengthened our bonds and expanded our Dawah reach significantly.'
       highlight: 'توحيد أكثر من ١٥ جنسية', // '15+ nationalities united'
     },
     testimonial3: {
       name: 'الأخ يوسف إبراهيم', // Arabic version of 'Brother Yusuf Ibrahim'
       role: 'مدير المسجد', // 'Mosque Administrator'
-      location: 'بروكسل، بلجيكا', // 'Brussels, Belgium'
+      location: 'ماسيك، بلجيكا', // 'Maaseik, Belgium'
       content: 'أدهشتنا بساطة الإعداد. في غضون دقائق، كان كبار السن في جماعتنا يصلون إلى الترجمات على هواتفهم. التكنولوجيا في خدمة الإيمان بشكل مثالي.', // 'The simplicity of setup amazed us. Within minutes, our elderly congregation members were accessing translations on their phones. Technology serving faith perfectly.'
       highlight: 'إعداد في أقل من ١٠ دقائق', // 'Setup in under 10 minutes'
     },
@@ -251,7 +251,7 @@ export const ar: TranslationStructure = {
         name: 'مبتدئ', // 'starter'
         description: 'مثالي للمساجد الصغيرة مع خطب الجمعة والإعلانات العرضية', // 'perfect for small mosques with friday sermons and occasional announcements'
         price: {
-          monthly: '€49', // Keep price as is
+          monthly: '€99', // Keep price as is
           yearly: '€470', // Keep price as is
         },
         features: [
@@ -270,7 +270,7 @@ export const ar: TranslationStructure = {
         description: 'مثالي للمساجد النشطة مع برامج ودروس منتظمة', // 'ideal for active mosques with regular programs and classes'
         popularBadge: 'الأكثر شيوعًا', // 'most popular'
         price: {
-          monthly: '€99', // Keep price as is
+          monthly: '€199', // Keep price as is
           yearly: '€950', // Keep price as is
         },
         features: [

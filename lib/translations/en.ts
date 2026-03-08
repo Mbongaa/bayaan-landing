@@ -195,21 +195,21 @@ export const en: TranslationStructure = {
     testimonial1: {
       name: 'Sheikh Ahmad Hassan',
       role: 'Imam, Masjid Al-Noor',
-      location: 'Amsterdam, Netherlands',
+      location: 'Roermond, Netherlands',
       content: 'Bayaan has transformed our Friday prayers. Our non-Arabic speaking youth are finally engaged and understanding the khutbah. This is true Dawah in action.',
       highlight: 'Youth engagement increased by 300%',
     },
     testimonial2: {
-      name: 'Sister Fatima Al-Rashid',
+      name: 'Sheikh Mamdouh',
       role: 'Community Director',
-      location: 'London, UK',
+      location: 'Eindhoven, Netherlands',
       content: 'As a diverse community with over 15 nationalities, Bayaan bridges our language gaps beautifully. It\'s strengthened our bonds and expanded our Dawah reach significantly.',
       highlight: '15+ nationalities united',
     },
     testimonial3: {
       name: 'Brother Yusuf Ibrahim',
       role: 'Mosque Administrator',
-      location: 'Brussels, Belgium',
+      location: 'Maaseik, Belgium',
       content: 'The simplicity of setup amazed us. Within minutes, our elderly congregation members were accessing translations on their phones. Technology serving faith perfectly.',
       highlight: 'Setup in under 10 minutes',
     },
@@ -247,7 +247,7 @@ export const en: TranslationStructure = {
         name: 'starter',
         description: 'perfect for small mosques with friday sermons and occasional announcements',
         price: {
-          monthly: '€49',
+          monthly: '€99',
           yearly: '€470',
         },
         features: [
@@ -266,7 +266,7 @@ export const en: TranslationStructure = {
         description: 'ideal for active mosques with regular programs and classes',
         popularBadge: 'most popular',
         price: {
-          monthly: '€99',
+          monthly: '€199',
           yearly: '€950',
         },
         features: [
